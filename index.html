@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="theme-color" content="#00236f">
+  <meta name="description" content="FormulaPass — Guia Estratégico de Fórmulas para Concursos Públicos. Domine as fórmulas mais cobradas pelas bancas FGV, FCC e Cebraspe.">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <title>FormulaPass — Guia Estratégico de Fórmulas</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Material Symbols -->
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet">
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="styles.css">
+
+  <style>
+    /* Material Symbols base config */
+    .material-symbols-outlined {
+      font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+      vertical-align: middle;
+      display: inline-block;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ═══ Header ═══ -->
+  <header class="app-header" id="app-header">
+    <div class="app-header__logo">
+      <span class="material-symbols-outlined app-header__logo-icon">menu_book</span>
+      <h1 class="app-header__logo-text">FormulaPass</h1>
+    </div>
+    <div class="app-header__actions">
+      <button class="icon-btn" aria-label="Buscar">
+        <span class="material-symbols-outlined">search</span>
+      </button>
+      <div class="avatar" id="user-avatar">JD</div>
+    </div>
+  </header>
+
+  <!-- ═══ Main Content ═══ -->
+  <main class="main-content" id="app-main">
+    <!-- Pages rendered here by app.js -->
+  </main>
+
+  <!-- ═══ Bottom Navigation ═══ -->
+  <nav class="bottom-nav" id="bottom-nav">
+    <button class="nav-item" data-route="inicio" aria-label="Início">
+      <span class="material-symbols-outlined">home</span>
+      <span class="nav-item__label">Início</span>
+    </button>
+    <button class="nav-item" data-route="estatisticas" aria-label="Estatísticas">
+      <span class="material-symbols-outlined">analytics</span>
+      <span class="nav-item__label">Estatísticas</span>
+    </button>
+    <button class="nav-item" data-route="dicas" aria-label="Dicas">
+      <span class="material-symbols-outlined">lightbulb</span>
+      <span class="nav-item__label">Dicas</span>
+    </button>
+    <button class="nav-item" data-route="engenharia" aria-label="Engenharia">
+      <span class="material-symbols-outlined">engineering</span>
+      <span class="nav-item__label">Engenharia</span>
+    </button>
+    <button class="nav-item" data-route="perfil" aria-label="Perfil">
+      <span class="material-symbols-outlined">person</span>
+      <span class="nav-item__label">Perfil</span>
+    </button>
+  </nav>
+
+  <!-- ═══ Scripts ═══ -->
+  <script src="data.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="supabase.js"></script>
+  <script src="pages.js"></script>
+  <script src="app.js"></script>
+
+</body>
+</html>
